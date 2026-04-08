@@ -1,0 +1,53 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+/* Navigation links at the top */
+.nav a {
+    margin-right: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    color: blue;
+    text-decoration: underline;
+}
+
+/* Each "page" is a div that we show/hide */
+.page {
+    display: none;
+    margin-top: 20px;
+}
+.page.active {
+    display: block;
+}
+
+/* Basic table styling */
+table {
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+th, td {
+    border: 1px solid #999;
+    padding: 6px 10px;
+    text-align: left;
+}
+th {
+    background-color: #ddd;
+}
+
+/* Messages (success/error) */
+.msg-success { color: green; }
+.msg-error { color: red; }
+
+/* Some spacing for form fields */
+label {
+    display: inline-block;
+    width: 160px;
+    margin-bottom: 5px;
+}
+.form-row {
+    margin-bottom: 8px;
+}
+
+hr { margin: 20px 0; }
+h2 { margin-top: 0; }
